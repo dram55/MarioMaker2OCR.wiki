@@ -18,7 +18,7 @@
          - Broadcast new level info thru the Websockets server.
    1) For each image frame in the buffer:
       - For each available template image: (death icons, exit level button, start over button)
-         - Run the frame and template image through [`OpenCv.MinMax()`](http://www.emgu.com/wiki/files/4.1.0/document/html/6d14cf3b-8946-cc94-924b-e2b1fe12e5e2.htm).
+         - Run the frame and template image through [`OpenCv.MatchTemplate()`](http://www.emgu.com/wiki/files/4.1.0/document/html/b3338784-01bf-8b21-d107-301cafad04d8.htm).
          - If there is a match:
             - Broadcast this event thru the Websockets server.
             - Break from logic.
